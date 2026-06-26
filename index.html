@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="noir">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Escape by the Portal — Vadodara's cinematic cat, VR & board-game cafe in Bhayli. Coffee. Chill. Escape." />
+    <meta name="theme-color" content="#100d0a" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Escape by the Portal | Coffee. Chill. Escape." />
+    <meta property="og:description" content="Vadodara's cat, VR & board-game lounge under an open roof. Rated 4.8 on Google." />
+    <meta property="og:type" content="website" />
+
+    <title>Escape by the Portal | Coffee. Chill. Escape.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ============== PRELOADER ============== -->
+    <div class="ep-loader" id="loader" aria-hidden="true">
+        <div class="ep-loader__mark">🐾</div>
+        <div class="ep-loader__bar"><span></span></div>
+        <p class="ep-loader__text">Opening the portal…</p>
+    </div>
+
+    <!-- ============== READING PROGRESS ============== -->
+    <div class="ep-progress" id="progress"></div>
+
+    <!-- ============== HEADER ============== -->
+    <header class="ep-header" id="header">
+        <div class="ep-shell ep-header__inner">
+            <a href="#hero" class="ep-brand" data-scroll>
+                <span class="ep-brand__glyph">🐾</span>
+                <span class="ep-brand__name">Escape <em>by the</em> Portal</span>
+            </a>
+
+            <nav class="ep-nav" id="nav" aria-label="Primary">
+                <a href="#experience" data-scroll>Experience</a>
+                <a href="#crew" data-scroll>The Crew</a>
+                <a href="#menu" data-scroll>Menu</a>
+                <a href="#voices" data-scroll>Voices</a>
+                <a href="#visit" data-scroll>Visit</a>
+            </nav>
+
+            <div class="ep-header__actions">
+                <button class="ep-mode" id="modeToggle" aria-label="Toggle light / dark mode">
+                    <span class="ep-mode__icon">◐</span>
+                </button>
+                <a href="#visit" class="ep-btn ep-btn--ghost ep-header__cta" data-scroll data-magnetic>Reserve</a>
+                <button class="ep-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============== HERO ============== -->
+        <section class="ep-hero" id="hero">
+            <div class="ep-hero__aura" data-parallax="0.25"></div>
+
+            <div class="ep-shell ep-hero__inner">
+                <div class="ep-hero__copy">
+                    <p class="ep-kicker" data-fade>Bhayli · Vadodara · ★ 4.8 on Google</p>
+                    <h1 class="ep-hero__title" data-fade>
+                        Coffee. Chill.
+                        <span class="ep-hero__accent">Escape.</span>
+                    </h1>
+                    <p class="ep-hero__lede" data-fade>
+                        An open-roof sanctuary where immersive VR worlds, tabletop battles,
+                        and home-style plates meet a crew of free-roaming cats.
+                    </p>
+
+                    <div class="ep-hero__cta" data-fade>
+                        <a href="#visit" class="ep-btn ep-btn--gold" data-scroll data-magnetic>Reserve a Table</a>
+                        <a href="#menu" class="ep-btn ep-btn--line" data-scroll data-magnetic>View the Menu</a>
+                    </div>
+
+                    <dl class="ep-hero__stats" data-fade>
+                        <div><dt data-count="4.8" data-dec="1">0</dt><dd>Google Rating</dd></div>
+                        <div><dt data-count="82" data-suffix="+">0</dt><dd>Guest Reviews</dd></div>
+                        <div><dt data-count="6">0</dt><dd>Resident Cats</dd></div>
+                    </dl>
+                </div>
+
+                <figure class="ep-hero__stage" data-fade>
+                    <div class="ep-hero__photo" data-parallax="-0.12">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1100&auto=format&fit=crop" alt="A relaxed resident cat at Escape by the Portal" />
+                    </div>
+                    <figcaption class="ep-chip ep-chip--a">🥽 VR Arena</figcaption>
+                    <figcaption class="ep-chip ep-chip--b">🎲 Game Library</figcaption>
+                    <figcaption class="ep-chip ep-chip--c">🌿 Open Roof</figcaption>
+                </figure>
+            </div>
+
+            <!-- marquee tagline -->
+            <div class="ep-marquee" aria-hidden="true">
+                <div class="ep-marquee__track">
+                    <span>Dine-in</span><i>•</i><span>Drive-through</span><i>•</i><span>VR Gaming</span><i>•</i>
+                    <span>Board Games</span><i>•</i><span>Open-Roof Garden</span><i>•</i><span>Rescue Cats</span><i>•</i>
+                    <span>Dine-in</span><i>•</i><span>Drive-through</span><i>•</i><span>VR Gaming</span><i>•</i>
+                    <span>Board Games</span><i>•</i><span>Open-Roof Garden</span><i>•</i><span>Rescue Cats</span><i>•</i>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== EXPERIENCE ============== -->
+        <section class="ep-section" id="experience">
+            <div class="ep-shell">
+                <header class="ep-head" data-fade>
+                    <p class="ep-eyebrow">The Experience</p>
+                    <h2 class="ep-title">A cafe that doubles as a getaway</h2>
+                </header>
+                <div class="ep-grid ep-grid--feature" id="featureGrid"><!-- rendered by JS --></div>
+            </div>
+        </section>
+
+        <!-- ============== CREW (cats) ============== -->
+        <section class="ep-section ep-section--soft" id="crew">
+            <div class="ep-shell ep-crew">
+                <div class="ep-crew__intro" data-fade>
+                    <p class="ep-eyebrow">The Real Owners</p>
+                    <h2 class="ep-title">Meet the resident crew</h2>
+                    <p class="ep-prose">
+                        They run this place. We just brew the coffee. Tap a face to learn who you'll
+                        be sharing your table with.
+                    </p>
+                    <div class="ep-crew__roster" id="catRoster"><!-- rendered by JS --></div>
+                </div>
+
+                <article class="ep-crew__feature" id="catFeature" data-fade><!-- rendered by JS --></article>
+            </div>
+        </section>
+
+        <!-- ============== MENU (filterable) ============== -->
+        <section class="ep-section" id="menu">
+            <div class="ep-shell">
+                <header class="ep-head" data-fade>
+                    <p class="ep-eyebrow">₹400–600 per person</p>
+                    <h2 class="ep-title">The Portal fuel menu</h2>
+                </header>
+
+                <div class="ep-filters" id="menuFilters" role="tablist" aria-label="Menu categories"><!-- rendered by JS --></div>
+                <div class="ep-grid ep-grid--menu" id="menuGrid"><!-- rendered by JS --></div>
+
+                <aside class="ep-kitchen" data-fade>
+                    <span class="ep-kitchen__quote">“</span>
+                    <p>Everything is made fresh from scratch right here. Premium dishes may take a little
+                    longer, so dive into a VR world, start a board game, or befriend a cat while you wait.</p>
+                    <footer>— The Portal Kitchen</footer>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ============== VOICES (reviews carousel) ============== -->
+        <section class="ep-section ep-section--soft" id="voices">
+            <div class="ep-shell">
+                <header class="ep-head ep-head--row" data-fade>
+                    <div>
+                        <p class="ep-eyebrow">Voices of the Portal</p>
+                        <h2 class="ep-title">Loved by locals &amp; guides</h2>
+                    </div>
+                    <div class="ep-score">
+                        <strong>4.8</strong>
+                        <span class="ep-stars" aria-hidden="true">★★★★★</span>
+                        <small>82 Google reviews</small>
+                    </div>
+                </header>
+
+                <div class="ep-carousel" data-fade>
+                    <div class="ep-carousel__viewport"><div class="ep-carousel__track" id="reviewTrack"><!-- rendered by JS --></div></div>
+                    <div class="ep-carousel__controls">
+                        <button class="ep-round" id="revPrev" aria-label="Previous review">‹</button>
+                        <div class="ep-dots" id="revDots"></div>
+                        <button class="ep-round" id="revNext" aria-label="Next review">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== VISIT ============== -->
+        <section class="ep-section" id="visit">
+            <div class="ep-shell">
+                <div class="ep-visit">
+                    <div class="ep-visit__panel" data-fade>
+                        <p class="ep-eyebrow">Plan Your Escape</p>
+                        <h2 class="ep-title">Find the Portal in Vadodara</h2>
+
+                        <ul class="ep-info">
+                            <li><span class="ep-info__ic">📍</span><p>The Food Castle, 103, Vasna–Bhayli Main Rd, beside Nayara Petrol Pump, Bhayli, Vadodara, Gujarat 391410</p></li>
+                            <li><span class="ep-info__ic">🕒</span><p>Open daily · 4:00 PM – 11:00 PM</p></li>
+                            <li><span class="ep-info__ic">📞</span><p><a href="tel:07984534385">079845 34385</a></p></li>
+                            <li><span class="ep-info__ic">🚗</span><p>Dine-in · Drive-through · No-contact delivery</p></li>
+                        </ul>
+
+                        <div class="ep-visit__cta">
+                            <a href="tel:07984534385" class="ep-btn ep-btn--gold" data-magnetic>Call to Book</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Escape+by+the+Portal+Bhayli+Vadodara" target="_blank" rel="noopener" class="ep-btn ep-btn--line" data-magnetic>Get Directions ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="ep-visit__map" data-fade>
+                        <iframe
+                            title="Map to Escape by the Portal"
+                            src="https://maps.google.com/maps?q=Escape%20by%20the%20Portal%20Bhayli%20Vadodara&z=15&output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============== FOOTER ============== -->
+    <footer class="ep-footer">
+        <div class="ep-shell ep-footer__inner">
+            <a href="#hero" class="ep-brand" data-scroll>
+                <span class="ep-brand__glyph">🐾</span>
+                <span class="ep-brand__name">Escape <em>by the</em> Portal</span>
+            </a>
+            <p class="ep-footer__tag">Coffee. Chill. Escape.</p>
+            <p class="ep-footer__credit">© 2026 · Crafted for Escape by the Portal</p>
+        </div>
+    </footer>
+
+    <button class="ep-top" id="toTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
